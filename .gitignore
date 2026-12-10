@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+~$*.xlsx
+~$*.xls
+.DS_Store
+Thumbs.db
+outputs/waste_watch.db
+outputs/notifications_log.jsonl
+outputs/clean_hourly_*.csv
